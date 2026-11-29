@@ -8,8 +8,11 @@ Auto-names every herdr pane with a short, memorable callsign (`neon`, `mars`, `l
 
 ```sh
 herdr plugin install reobin/herdr-callsigns
-herdr plugin action invoke herdr-callsigns.install-skill
+herdr plugin action invoke install-skill --plugin herdr-callsigns
 ```
+
+Requires herdr >= 0.9.5 (verified against 0.9.5: `[[startup]]` + `pane.created` hooks,
+`label` on panes, live agent `name` for collision avoidance).
 
 The second command installs the `herdr-callsigns` skill into this machine's agent skill directories, for Claude and `~/.agents`-style harnesses. Check it landed with `herdr plugin log list --plugin herdr-callsigns`.
 
